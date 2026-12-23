@@ -117,8 +117,6 @@ MyBiniku tidak berafiliasi dengan WhatsApp. Bot tidak resmi berisiko diblokir, j
   </a>
 </p>
 
-Stiker audio: kode asli oleh **Nimzz**, remake oleh **ZavedyaID**.
-
 ---
 
 <p align="center">
