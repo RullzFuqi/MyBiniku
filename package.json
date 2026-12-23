@@ -1,0 +1,41 @@
+{
+  "name": "MyBiniku",
+  "version": "1.0.0",
+  "description": "An AI-powered WhatsApp companion with natural conversations, customizable personalities, contextual memory, and intelligent media interactions.",
+  "type": "module",
+  "main": "index.js",
+  "homepage": "https://github.com/RullzFuqi/MyBiniku#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RullzFuqi/MyBiniku.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RullzFuqi/MyBiniku/issues"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "ai",
+    "companion",
+    "chatbot",
+    "baileys",
+    "personality",
+    "sticker"
+  ],
+  "license": "MIT",
+  "author": "RullzFuqi",
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "axios": "^1.0.0",
+    "baileys": "latest",
+    "chalk": "^5.0.0",
+    "node-cron": "^3.0.3",
+    "node-webpmux": "^3.0.0",
+    "ora": "^8.0.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
